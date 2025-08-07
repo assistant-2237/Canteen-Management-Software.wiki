@@ -35,7 +35,6 @@ Welcome to the Canteen-Management-Software wiki!
 Installation Guide | Step-by-step guide to install and run the software
 Features | Detailed explanation of all software features
 Usage Guide | How to use each module: Customers, Invoices, Products, Reports
-Shortcuts & Hotkeys | List of all available shortcut keys (F1–F12)
 Backup & Restore | Manual backup instructions
 FAQs | Frequently asked questions
 About Developer | Info about the developer and contact
